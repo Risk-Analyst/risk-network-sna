@@ -22,7 +22,7 @@ Python · NetworkX · pandas · matplotlib / pyvis
 
 ## 🔗 Part of the Risk × AI portfolio
 
-This repository is one module of a toolkit covering **AI for Risk** and **Risk for AI**. See the [profile](https://github.com/CyberSecurityDeveloper) for the full list.
+This repository is one module of a toolkit covering **AI for Risk** and **Risk for AI**. See the [profile](https://github.com/Risk-Analyst) for the full list.
 
 ---
-**Author:** Mohammad Sadegh Khatibpour · [ORCID](https://orcid.org/0009-0007-4285-3035) · [LinkedIn](https://www.linkedin.com/in/chief-risk-officer/) · [All projects](https://github.com/CyberSecurityDeveloper)
+**Author:** Mohammad Sadegh Khatibpour · [ORCID](https://orcid.org/0009-0007-4285-3035) · [LinkedIn](https://www.linkedin.com/in/chief-risk-officer/) · [All projects](https://github.com/Risk-Analyst)
